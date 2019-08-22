@@ -1,4 +1,4 @@
-## Registro y login de usuarios 
+## Descripción
 
 - Página de registro y login. 
 - En la página de registro se pedirá:
@@ -7,7 +7,8 @@
     - contraseña
 - En la página de login se pedirá la dirección de correo y una contraseña. Se mostrarán dos mensajes de error: 'usuario no existe' y 'contraseña incorrecta'.
 
-
-## Issues 
+## Issues en los que se implementa
 
 - Issue 01
+- Issue 02
+
