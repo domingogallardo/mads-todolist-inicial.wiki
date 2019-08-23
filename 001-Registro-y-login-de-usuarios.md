@@ -1,4 +1,3 @@
-**Código: TDL-001**
 
 ## Descripción
 
