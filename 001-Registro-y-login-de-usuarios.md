@@ -11,6 +11,5 @@
 
 ## Issues en los que se implementa
 
-- Issue 01
-- Issue 02
+- [Creación del modelo de usuario](https://github.com/domingogallardo/mads-todolist-inicial/issues/1)
 
